@@ -52,6 +52,7 @@ export const calendarUrl = `https://calendar.google.com/calendar/render?${new UR
 
 /**
  * Google Apps Script web app URL (ends with /exec) that saves RSVPs and wishes.
- * Deploy google-apps-script/code.gs, then paste the URL here.
+ * Deployed from google-apps-script/code.gs.
  */
-export const GOOGLE_SCRIPT_URL = '';
+export const GOOGLE_SCRIPT_URL =
+  'https://script.google.com/macros/s/AKfycby2vheSR2bThcUFMZA3xq2EWXOv7TzDNNJ_NVQ8TvrbmifhcQRFVX9bGEiVWsR4ebpx/exec';
